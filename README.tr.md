@@ -53,6 +53,14 @@ Claude işe başlamadan önce Astra'nın ona öğrettiklerini okur. Astra'yı tu
 
 Dokuzunu da bu rehberle Claude tasarladı, fotoğrafları Codex çekti.
 
+## Bir telefon uygulaması
+
+![Bir hava durumu uygulamasının beş telefon ekranı: penceredeki kedi gri göğe ters ters bakıyor, bir el askıdan sarı şemsiyeyi alıyor, bir başkası ipteki son küçük tişörte uzanıyor, aynı tişört karda kaskatı donmuş, kedi güneşte sırtüstü yatıyor](assets/phone.webp)
+
+Bir mobil hava durumu uygulaması. Claude ile Codex fikirlerini ayrı ayrı yazdı, zayıf olanları eledi, bunlar kaldı. Fotoğrafları Codex çekti, uygulamayı Claude kurdu. Saatleri kaydırınca gökyüzüyle birlikte kedi de değişiyor.
+
+[Öbür ekranları](astra/examples/same-brief/README.md#three-first-screens-for-a-weather-app-on-the-phone) ve [bundan çıkan ders](astra/web-apps.md#an-app-thats-opened-for-one-answer-on-the-phone) (İngilizce).
+
 ## Sorular
 
 ### Hem Claude hem Codex şart mı?

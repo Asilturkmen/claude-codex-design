@@ -324,3 +324,10 @@ Asked separately, Opus and Astra both came up with the weather, a window and an 
 | ![Four phones: a tabby in a window glares at a grey sky, looks out at the rain, sleeps at night, lies on its back in the sun. Below, a strip of hours](weather-1-cat.webp) | **The cat in the window.** Drag the hours, and the weather outside and the cat change. |
 | ![Three phones: a hand takes a jacket, a yellow umbrella, a red scarf from the same coat rack. Below, a slider with the time](weather-2-door.webp) | **On the way out.** "When will you be home?" The rack says what to take. |
 | ![Two phones: a hand reaches for the last little T-shirt on the line, then the line is empty but for a sparrow. Below, a curve of the rain and a yellow button](weather-3-peg.webp) | **The last peg.** 25 minutes until the rain. Set the reminder, and the washing is in. |
+
+Then the three as one app, "Pencere" (window). Liked.
+
+| | |
+|---|---|
+| ![Four phones: New Year's Day in the snow with the whole week below, the coat rack, the line with a sparrow after the reminder is set, a list of places with the cat in each](weather-4-app.webp) | **The app.** Three words on top, one control below. Each heading has kept its own typeface. |
+| ![Four phones: the cat begs at falling snow, a T-shirt frozen stiff on the line, a full line in the sun for three dry days, the same line larger for a dry week](weather-5-app-elsewhere.webp) | **In other weather.** Kars in the snow ("Somebody was left on the line"), İzmir with three dry days, Antalya with nothing to report. |

@@ -214,4 +214,13 @@ The owner dropped the hairdresser and asked for phone interfaces. One app everyb
 - **The control changes the picture.** Nine photographs for three screens, six of them made from the first three.
 - **Codex's last look** found what 77 passed checks hadn't: advice that forgot the umbrella, and a number that read as something else. A look at the finished page found two more, a strip that came to rest at the wrong hour and a page that scrolled by itself.
 
-New: a section in [`web-apps.md`](astra/web-apps.md), one line each in [`README.md`](astra/README.md) and [`looking.md`](astra/looking.md). With all three liked, the vote doesn't say which is best. And it's a first screen: whether the idea carries a whole app, with other places and a week, hasn't been tried.
+New: a section in [`web-apps.md`](astra/web-apps.md), one line each in [`README.md`](astra/README.md) and [`looking.md`](astra/looking.md). With all three liked, the vote doesn't say which is best. And it's a first screen: whether the idea carries a whole app is D-050.
+
+**D-050 · 2026-12-27 · Three liked screens became one app, and it held.**
+"Pencere", window: weather, going out, rain and snow, with a week, nine places and a reminder. Liked. Four more photographs were enough, thirteen in all.
+
+- **Codex before:** no bar at the bottom, one sentence for the week instead of seven small cats, a T-shirt frozen stiff for the snow.
+- **Codex after:** the joined screens had lost their own headings and their sky. Both came back.
+- **The test** found a real fault that no picture shows: Enter in the search closed the list and opened it again.
+
+New: a section in [`web-apps.md`](astra/web-apps.md). It was tried in one browser at phone sizes, not in Safari and not on a real phone. The three screens had been chosen before, so this says that joining didn't spoil them, not that the way there is the best one.

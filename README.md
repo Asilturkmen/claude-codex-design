@@ -55,6 +55,16 @@ Claude designed all nine with this guide, and Codex took the photographs. The pa
 
 <sub>"Who's opening tomorrow?" · "Any slippers?" · "The tea man's in goal again." · "Dipping your bread is nothing to be ashamed of." · "Our coffee rests for three days." · "Will we make it to the end of the month?" · "I'd only gone out for bread." · "Whoever comes last gets rice." · "We're one short."</sub>
 
+## A phone app
+
+![Five phone screens of a weather app: a tabby in the window glares at a grey sky, a hand takes a yellow umbrella from the coat rack, another reaches for the last little T-shirt on the line, the same T-shirt frozen stiff in the snow, the cat on its back in the sun](assets/phone.webp)
+
+A mobile app for the weather. Claude and Codex both wrote down ideas, threw out the weaker ones and kept these. Codex took the photographs, Claude built the app. Drag the hours, and the cat changes with the sky. In Turkish as well, from left to right:
+
+<sub>"Rain starts at four." · "If you're staying till evening, take the umbrella." · "25 minutes until the rain." · "3 hours until the snow stops. Somebody was left on the line." · "Sun today, no rain."</sub>
+
+[More of its screens](astra/examples/same-brief/README.md#three-first-screens-for-a-weather-app-on-the-phone), and [what we learned from it](astra/web-apps.md#an-app-thats-opened-for-one-answer-on-the-phone).
+
 ## Questions
 
 ### Do I need both Claude and Codex?

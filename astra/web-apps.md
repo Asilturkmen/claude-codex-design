@@ -76,6 +76,18 @@ Weather, the next bus, is the shop open: five times a day, for three seconds. He
 - **The largest number is taken for the answer.** After setting a reminder, a huge "15.50" read as the time of the rain. The minutes stayed large, and the reminder went into the button.
 - **Three versions are three different acts.** If only the colour and the picture change, it's one version. Here one drags, one sets a time, one presses.
 
+### When such screens become one app
+
+The three were then joined, with a week, nine places and a reminder, and the owner liked that too ([the app](examples/same-brief/weather-4-app.webp), [in other weather](examples/same-brief/weather-5-app-elsewhere.webp)).
+
+- **What was liked survives the joining.** The first draft gave all three one typeface and put two rows of navigation on top. Astra: "We've lost two things I liked in the first versions." The headings got their own typefaces back, and only the interface around them shares one. The two rows became one, and the sky came back.
+- **The sections stand on top, as three words,** because the lower edge belongs to the control. A bar at the bottom would have cost the photograph its height. (With lists it's the other way round, see the next section.)
+- **A section's name is true for everything in it.** "Now" was wrong as soon as somebody looked at Friday there. It's "Weather" now.
+- **Hours are dragged, the week is seen at once:** seven narrow columns, no scrolling. A finger that passes over them changes the picture.
+- **Nothing to report is an answer too.** "No rain this week. Hang out the washing." The control goes, and the picture gets larger. Raining already, snow, dry for three days: each has its own sentence and picture.
+- **Let the data write the sentences,** then print all of them, for every place and every hour, and read them before you look at a screen. That's where "no rain until Tuesday" shows up on a Sunday evening when only Monday is dry.
+- **Say in the order how high the subject may reach.** The first cat in the snow stood on its hind legs, lovely, and its head was in the sentence. "Its ears not higher than 41 percent from the top" solved it.
+
 ## An app that's opened every week, on the phone
 
 The same person, one hand, the same few jobs. From four apps for one brief, which Astra then used side by side ([first screens](examples/same-brief/football-app-match.webp), [somebody has dropped out](examples/same-brief/football-app-dropout.webp), [teams](examples/same-brief/football-app-teams.webp)):
